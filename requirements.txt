@@ -1,0 +1,26 @@
+# ETL Biodiversité - Dépendances Python
+# Installation: pip install -r requirements.txt
+
+# === Core ===
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# === HTTP Async ===
+aiohttp>=3.9.0
+aiolimiter>=1.1.0  # Rate limiting async (token bucket)
+
+# === Retries ===
+tenacity>=8.2.0  # Retries avec backoff exponentiel
+
+# === Data Processing ===
+duckdb>=0.9.0  # SQL in-memory ultra-performant
+pyarrow>=14.0.0  # Parquet I/O
+pandas>=2.0.0  # Optionnel, pour conversions
+
+# === Download (sync, pour le backbone) ===
+requests>=2.31.0
+
+# === Dev/Debug ===
+# ipython  # Optionnel
+# pytest   # Pour les tests
+# pytest-asyncio  # Pour tester le code async
